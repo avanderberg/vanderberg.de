@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Content Security Policy. Must precede any resource-loading tag.
+       form-action covers the native POST without JavaScript, connect-src
+       the fetch path. frame-ancestors and X-Content-Type-Options cannot be
+       set via meta tag, and GitHub Pages does not allow custom headers. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src https://formspree.io; form-action https://formspree.io; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- SEO Primary Meta Tags -->
+  <title>Alexander van der Berg | Testing &amp; Cyber Security</title>
+  <meta name="description" content="Software testing and cyber security in Zurich: test automation, release sign-off, security testing. ISTQB CTFL, IREB CPRE, Federal Diploma, OSCP+.">
+  <meta name="author" content="Alexander van der Berg">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="canonical" href="https://www.vanderberg.de/">
+  <link rel="alternate" hreflang="en" href="https://www.vanderberg.de/" />
+  <link rel="alternate" hreflang="de" href="https://www.vanderberg.ch/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.vanderberg.de/" />
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.vanderberg.de/">
+  <meta property="og:title" content="Alexander van der Berg | Testing &amp; Cyber Security">
+  <meta property="og:description" content="Software testing and cyber security in Zurich: test automation, release sign-off, security testing. ISTQB CTFL, IREB CPRE, Federal Diploma, OSCP+.">
+  <meta property="og:image" content="https://www.vanderberg.de/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Alexander van der Berg, software testing and cyber security in Zurich">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:site_name" content="Alexander van der Berg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alexander van der Berg | Testing &amp; Cyber Security">
+  <meta name="twitter:description" content="Verifying software before it goes live: function and security. Thirteen years of software testing, Federal Diploma in Cyber Security, OSCP+. Zurich.">
+  <meta name="twitter:image" content="https://www.vanderberg.de/images/og-image.jpg">
+  <meta name="twitter:image:alt" content="Alexander van der Berg, software testing and cyber security in Zurich">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://www.vanderberg.de/#person",
+    "name": "Alexander van der Berg",
+    "url": "https://www.vanderberg.de/",
+    "description": "Software testing and cyber security: thirteen years of software testing and test automation with accountability for release sign-off, plus the Federal Diploma of Higher Education in Cyber Security and OSCP+.",
+    "knowsAbout": [
+      "Software Testing",
+      "Quality Assurance",
+      "Test Automation",
+      "Test Design",
+      "Release Sign-off",
+      "Requirements Engineering",
+      "Security Testing",
+      "Vulnerability Management",
+      "Cyber Security",
+      "PSD2",
+      "GDPR"
+    ],
+    "image": "https://www.vanderberg.de/images/portrait.webp",
+    "email": "alexander@vanderberg.de",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Zurich",
+      "addressCountry": "CH"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/avanderberg/",
+      "https://github.com/avanderberg",
+      "https://www.vanderberg.ch/"
+    ],
+    "knowsLanguage": [
+      "de",
+      "en",
+      "es"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "name": "ISTQB Certified Tester Foundation Level (CTFL)"
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "name": "IREB Certified Professional for Requirements Engineering (CPRE)"
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Cyber Security Specialist, Federal Diploma of Higher Education"
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "name": "OffSec Certified Professional+ (OSCP+)"
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "name": "PortSwigger Burp Suite Certified Practitioner (BSCP)"
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Associate of ISC2"
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+
+  <a href="#content" class="skip-link">Skip to content</a>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" role="navigation" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a href="#top" class="nav-logo">van der <span>Berg</span></a>
+      <button type="button" class="nav-toggle" aria-label="Open/close menu" aria-controls="nav-links" aria-expanded="false" id="nav-toggle">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="/testing">Testing</a></li>
+        <li><a href="/security">Security</a></li>
+        <li><a href="#projects">Career</a></li>
+        <li><a href="#testimonials">References</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+        <li><a href="https://www.vanderberg.ch/" class="lang-switch" lang="de" hreflang="de" aria-label="Zur deutschen Version wechseln">DE</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="content" tabindex="-1">
+
+  <!-- HERO -->
+  <section id="top" class="hero" aria-label="Introduction">
+    <div class="hero-bg" role="presentation" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="section-label">Software Testing &amp; Cyber Security</p>
+        <h1>Verifying software <span>before</span> it goes live</h1>
+        <p class="subtitle">
+          Does it work, and is it secure? For thirteen years I answered both questions in agile
+          teams, most recently with accountability for release sign-off.
+        </p>
+        <div class="hero-badges">
+          <span class="badge">ISTQB CTFL</span>
+          <span class="badge">IREB CPRE</span>
+          <span class="badge">Federal Diploma, Cyber Security</span>
+          <span class="badge">OSCP+</span>
+        </div>
+        <div class="hero-actions">
+          <a href="/testing" class="btn">Testing profile</a>
+          <a href="/security" class="btn btn-outline">Security profile</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img
+          src="images/portrait.webp"
+          srcset="images/portrait-440.webp 440w, images/portrait.webp 680w"
+          sizes="(max-width: 768px) 220px, 340px"
+          alt="Alexander van der Berg, software testing and cyber security in Zurich"
+          class="hero-photo"
+          width="340"
+          height="440"
+          loading="eager"
+          fetchpriority="high"
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust-bar" aria-label="Profile summary">
+    <ul class="trust-bar-inner" role="list">
+      <li class="trust-item">13 years in software testing</li>
+      <li class="trust-item">Regulated environments: PSD2, GDPR</li>
+      <li class="trust-item">Zurich and Zug area</li>
+      <li class="trust-item">German · English · Spanish</li>
+    </ul>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <img
+            src="images/photo-on-computer.webp"
+            srcset="images/photo-on-computer-480.webp 480w, images/photo-on-computer.webp 800w"
+            sizes="(max-width: 768px) 100vw, 380px"
+            alt="Alexander van der Berg at work"
+            class="about-photo"
+            width="800"
+            height="1067"
+            loading="lazy"
+          >
+        </div>
+        <div class="about-text">
+          <p class="section-label">About me</p>
+          <h2 id="about-heading">I'm Alexander van der Berg</h2>
+          <p>
+            From 2009 to 2021 I planned, automated and ran tests in agile development teams: for an
+            online bank, a weather service, a market research institute and a media company. In my
+            most recent roles I was accountable for release sign-off.
+          </p>
+          <p>
+            Security testing has been part of that since 2011. I found cross-site scripting and an
+            SQL-based denial of service and verified the fixes, later verified PSD2 compliance at an
+            online bank, and assessed and prioritised the findings of an external penetration test.
+          </p>
+          <p>
+            Since 2022 I have deepened the security side with the Federal Diploma of Higher Education
+            as a Cyber Security Specialist, OSCP+ and BSCP. To me, testing and security are the same
+            task with a different emphasis: proving that a system does what it promises. Raised in
+            Hamburg, I have lived in the Zurich area since 2022 and speak fluent German, English and Spanish.
+          </p>
+
+          <h3 class="about-cert-heading">Qualifications</h3>
+          <ul class="certifications" role="list">
+            <li class="cert-item">ISTQB Certified Tester Foundation Level (CTFL, 2008)</li>
+            <li class="cert-item">IREB Certified Professional for Requirements Engineering (CPRE, 2010)</li>
+            <li class="cert-item">Certified Scrum Product Owner (CSPO, 2011, valid until July 2020)</li>
+            <li class="cert-item">Certified ScrumMaster (CSM, 2010, valid until July 2020)</li>
+            <li class="cert-item">Cyber Security Specialist, Federal Diploma of Higher Education (2023)</li>
+            <li class="cert-item">OffSec Certified Professional+ (OSCP+, 2025, valid until August 2028)</li>
+            <li class="cert-item">Burp Suite Certified Practitioner (BSCP, 2024, valid until July 2029)</li>
+            <li class="cert-item">OffSec Kali Linux Certified Professional (KLCP, 2024)</li>
+            <li class="cert-item">Associate of ISC2 (2024)</li>
+            <li class="cert-item">CompTIA Security+ (2023, valid until October 2026)</li>
+            <li class="cert-item">Diploma in Business Informatics (University of Applied Sciences, 2008)</li>
+          </ul>
+
+          <div class="about-actions">
+            <a href="https://www.linkedin.com/in/avanderberg/" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn Profile</a>
+            <a href="#contact" class="btn btn-outline">Get in touch</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFILES -->
+  <section id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="services-intro">
+        <p class="section-label">Profiles</p>
+        <h2 id="services-heading">One career, two focus areas</h2>
+        <p>Both profiles describe the same positions. One shows how I verify function and quality,
+        the other how I find vulnerabilities and follow them through to the fix.</p>
+      </div>
+      <div class="profile-grid">
+
+        <article class="profile-card">
+          <div class="service-icon" aria-hidden="true">✅</div>
+          <h3>Software testing &amp; quality assurance</h3>
+          <p>From the test concept through automated tests to sign-off.</p>
+          <ul>
+            <li>Test strategy, test planning and acceptance testing</li>
+            <li>End-to-end automation for web, Android and iOS</li>
+            <li>Accountability for final release sign-off</li>
+            <li>Banking, payment, media and big data</li>
+          </ul>
+          <a href="/testing" class="btn">Go to testing profile</a>
+        </article>
+
+        <article class="profile-card">
+          <div class="service-icon" aria-hidden="true">🔐</div>
+          <h3>Cyber security</h3>
+          <p>From the vulnerability found to the fix verified.</p>
+          <ul>
+            <li>Vulnerability and patch management</li>
+            <li>Security testing of web applications</li>
+            <li>Regulatory work and evidence: PSD2, GDPR</li>
+            <li>Federal Diploma, OSCP+, BSCP</li>
+          </ul>
+          <a href="/security" class="btn">Go to security profile</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREER -->
+  <section id="projects" aria-labelledby="projects-heading">
+    <div class="container">
+      <p class="section-label">Experience</p>
+      <h2 id="projects-heading">Career</h2>
+      <p class="projects-intro">
+        Thirteen years in agile product teams, most recently at a regulated online bank. In the last
+        of my roles I was accountable for release sign-off, and security was part of the ongoing
+        work. Details are in the <a href="/testing">testing</a> and
+        <a href="/security">security</a> profiles.
+      </p>
+      <div class="projects-list">
+
+        <article class="project-card">
+          <p class="project-sector">Further training &#183; since 2022</p>
+          <h3>Cyber security</h3>
+          <ul>
+            <li>Cyber Security Specialist, Federal Diploma of Higher Education (2023)</li>
+            <li>OSCP+ (2025) and BSCP (2024): practical, proctored exams in provided lab
+            environments</li>
+            <li>Moved from Berlin to Zurich (2022)</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <p class="project-sector">Banking &#183; <span class="nowrap">2019&#8211;2021</span></p>
+          <h3>Online bank for the self-employed</h3>
+          <ul>
+            <li>Accountability for final release sign-off</li>
+            <li>Test design and test automation for Android, iOS and web</li>
+            <li>Verification of PSD2 compliance</li>
+            <li>Assessment and prioritisation of findings from an external penetration test</li>
+            <li>Leadership and mentoring of junior engineers</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <p class="project-sector">Weather service &amp; digital media &#183; <span class="nowrap">2018&#8211;2021</span></p>
+          <h3>Web and mobile products with tracking</h3>
+          <ul>
+            <li>Accountability for final release sign-off</li>
+            <li>Test design and testing of websites, Android and iOS apps</li>
+            <li>Testing of the GDPR-compliant tracking implementation</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <p class="project-sector">Big data / market research &#183; <span class="nowrap">2015&#8211;2018</span></p>
+          <h3>Big data analytics platform</h3>
+          <ul>
+            <li>Test design and test automation of web applications</li>
+            <li>Configuration and administration of the CI/CD pipeline</li>
+            <li>Code review of automated tests</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <p class="project-sector">Media &amp; e-commerce &#183; <span class="nowrap">2013&#8211;2015</span></p>
+          <h3>Mobile apps &amp; payment systems</h3>
+          <ul>
+            <li>Test design and testing of online payment systems</li>
+            <li>Testing and test automation for Android and iOS apps and mobile websites</li>
+            <li>Security testing of newly developed features</li>
+          </ul>
+        </article>
+
+      </div>
+      <p class="projects-note">
+        Further positions since 2009, including software testing for another market research company,
+        a photo printing provider, an e-commerce company, a game developer and the operator of three
+        social networks.
+        <a href="https://www.linkedin.com/in/avanderberg/" target="_blank" rel="noopener noreferrer">Full career history on LinkedIn &#8594;</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <p class="section-label">References</p>
+      <h2 id="testimonials-heading">From employment references</h2>
+      <p>
+        Extracts from written references issued by former employers, translated from the German
+        originals. The formal register is a convention of the Swiss and German Arbeitszeugnis.
+      </p>
+      <div class="testimonials-grid">
+
+        <figure class="testimonial-card">
+          <blockquote>
+            <p class="testimonial-text">
+              “Mr van der Berg works with absolute reliability even in difficult situations and
+              under time pressure, maintains a clear head throughout and always meets
+              deadlines.”
+            </p>
+          </blockquote>
+          <figcaption class="testimonial-author">Head of Development Operations</figcaption>
+        </figure>
+
+        <figure class="testimonial-card">
+          <blockquote>
+            <p class="testimonial-text">
+              “We came to know Mr van der Berg as a very reliable professional. He always
+              completed the tasks assigned to him to our complete satisfaction.”
+            </p>
+          </blockquote>
+          <figcaption class="testimonial-author">Managing Director</figcaption>
+        </figure>
+
+        <figure class="testimonial-card">
+          <blockquote>
+            <p class="testimonial-text">
+              “Mr van der Berg possesses extensive and broad expertise across all areas of
+              software QA, complemented by an excellent knowledge of agile development
+              processes.”
+            </p>
+          </blockquote>
+          <figcaption class="testimonial-author">IT Manager</figcaption>
+        </figure>
+
+        <figure class="testimonial-card">
+          <blockquote>
+            <p class="testimonial-text">
+              “Mr van der Berg has extensive specialist knowledge, a very focused and prudent
+              approach to work, and a high degree of independence.”
+            </p>
+          </blockquote>
+          <figcaption class="testimonial-author">Commercial Director</figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <p class="section-label">Contact</p>
+      <h2 id="contact-heading">Let's talk</h2>
+      <p class="contact-intro">
+        Whether it is an open role, a question about my profile, or a professional
+        conversation: I would be glad to hear from you.
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-lead">
+            Open to new roles in the Zurich and Zug area.
+          </p>
+          <p>
+            In software testing as well as in cyber security. Write to me using the form or
+            directly by email. LinkedIn also gives an overview of my career.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:alexander@vanderberg.de" class="contact-link">
+              <span aria-hidden="true">✉️</span>
+              alexander@vanderberg.de
+            </a>
+            <a href="https://www.linkedin.com/in/avanderberg/" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span aria-hidden="true">💼</span>
+              LinkedIn: avanderberg
+            </a>
+            <a href="https://github.com/avanderberg" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span aria-hidden="true">🐙</span>
+              GitHub: avanderberg
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <form
+            id="contact-form"
+            action="https://formspree.io/f/mykbggzo"
+            method="POST"
+            data-msg-required="Please fill in this field."
+            data-msg-email="Please enter a valid email address."
+            data-msg-sending="Sending…"
+          >
+            <input type="hidden" name="_subject" value="Contact form vanderberg.de">
+            <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="first-name">First name *</label>
+                <input type="text" id="first-name" name="first_name" required autocomplete="given-name" placeholder="John">
+              </div>
+              <div class="form-group">
+                <label for="last-name">Last name *</label>
+                <input type="text" id="last-name" name="last_name" required autocomplete="family-name" placeholder="Smith">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email address *</label>
+              <input type="email" id="email" name="email" required autocomplete="email" placeholder="john@company.com">
+            </div>
+            <div class="form-group">
+              <label for="company">Company</label>
+              <input type="text" id="company" name="company" autocomplete="organization" placeholder="Acme Ltd">
+            </div>
+            <div class="form-group">
+              <label for="message">Your message *</label>
+              <textarea id="message" name="message" required placeholder="What is it about?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-block">Send message</button>
+            <p class="form-note">* Required fields. I typically respond within 48 hours.</p>
+          </form>
+          <div id="form-success" role="alert" tabindex="-1">
+            ✓ Thank you! I will be in touch shortly.
+          </div>
+          <div id="form-error" role="alert" tabindex="-1">
+            The message could not be sent. Please try again or write to
+            <a href="mailto:alexander@vanderberg.de">alexander@vanderberg.de</a>.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <p>© Alexander van der Berg · Zurich, Switzerland</p>
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="mailto:alexander@vanderberg.de">Email</a>
+        <a href="https://www.linkedin.com/in/avanderberg/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/avanderberg" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/assets/main.js" defer></script>
+
+</body>
+</html>
